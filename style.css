@@ -1,0 +1,240 @@
+/* One stylesheet for every page, in the app's colours: teal header,
+   white card on the cream background. Dark colours follow the app's
+   night theme. */
+
+:root {
+  --window: #F7F3EA;
+  --surface: #FFFFFF;
+  --header: #3E7C7D;
+  --on-header: #FFFFFF;
+  --primary: #317C77;
+  --pale-teal: #CDE9E6;
+  --dark-teal: #1F524C;
+  --text: #1A1C1B;
+  --text-soft: #434A47;
+  --line: #DFE4E1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --window: #121715;
+    --surface: #1C2421;
+    --header: #1F524C;
+    --on-header: #E1E4E1;
+    --primary: #7FD1CE;
+    --pale-teal: #1F4F4E;
+    --dark-teal: #9BEDE0;
+    --text: #E1E4E1;
+    --text-soft: #BFC9C4;
+    --line: #3F4945;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: var(--window);
+  color: var(--text);
+}
+
+.page {
+  width: min(960px, 100%);
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  padding: 18px 22px;
+  background: var(--header);
+  color: var(--on-header);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Like the app's header chips: the current page is a solid pill. */
+.nav a {
+  color: var(--on-header);
+  text-decoration: none;
+  font-size: 0.92rem;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.nav a.active {
+  background: var(--on-header);
+  color: var(--header);
+  font-weight: 600;
+}
+
+/* Text pages: privacy, terms, user guide. */
+.doc {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 26px 22px 18px;
+  line-height: 1.68;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+  color: var(--text);
+}
+
+h2 {
+  font-size: 1.32rem;
+  margin-top: 1.8rem;
+  color: var(--primary);
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-top: 1.4rem;
+  color: var(--text);
+}
+
+p, li {
+  color: var(--text-soft);
+}
+
+strong {
+  font-weight: 600;
+  color: var(--text);
+}
+
+ul, ol {
+  margin: 0.5rem 0 0.5rem 20px;
+  padding: 0;
+}
+
+a {
+  color: var(--primary);
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+footer {
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  padding: 18px 22px 22px;
+  border-top: 1px solid var(--line);
+}
+
+/* Home page only. */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 22px;
+  text-align: center;
+}
+
+.hero-image {
+  width: min(100%, 520px);
+  display: block;
+  height: auto;
+  border-radius: 16px;
+}
+
+.text h2 {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  margin: 0;
+}
+
+.text p {
+  font-size: 1.04rem;
+  max-width: 600px;
+  margin: 12px auto 26px;
+  line-height: 1.7;
+}
+
+.play-badge img {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.about {
+  border-top: 1px solid var(--line);
+}
+
+.about h2:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding: 32px 24px;
+  }
+
+  header,
+  footer {
+    padding-left: 34px;
+    padding-right: 34px;
+  }
+
+  .doc {
+    padding: 34px 34px 24px;
+  }
+
+  .content {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    padding: 34px;
+    gap: 34px;
+  }
+
+  .hero-image {
+    max-width: 420px;
+  }
+
+  .text {
+    max-width: 430px;
+  }
+
+  .text p {
+    margin-left: 0;
+  }
+}

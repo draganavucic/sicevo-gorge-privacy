@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Layout for the Markdown pages (the user guide), so they look like
+     privacy.html and terms.html. The .html pages do not use it. -->
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ page.title }} - Sićevo Gorge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+    <header>
+      <div class="topbar">
+        <div class="brand">Sićevo Gorge</div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+        </nav>
+      </div>
+    </header>
+
+    <article class="doc">
+{{ content }}
+    </article>
+
+    <footer>
+      © 2026 Dragana Vucic - Sićevo Gorge App
+    </footer>
+  </main>
+
+</body>
+</html>

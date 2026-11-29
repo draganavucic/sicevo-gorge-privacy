@@ -4,215 +4,7 @@
   <meta charset="UTF-8">
   <title>Sićevo Gorge - Discover Nature</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    :root {
-      --bg-start: #9a89b2;
-      --bg-end: #6f5c89;
-      --accent: #b36b23;
-      --card-bg: rgba(44, 28, 58, 0.58);
-      --text-main: #fffaf5;
-      --text-soft: #f2e8de;
-      --line: rgba(255, 235, 214, 0.3);
-      --nav-bg: rgba(179, 107, 35, 0.16);
-      --focus-ring: rgba(255, 246, 236, 0.98);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      font-family: "Segoe UI", "Trebuchet MS", sans-serif;
-      background:
-        radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.2), transparent 36%),
-        radial-gradient(circle at 78% 20%, rgba(154, 137, 178, 0.28), transparent 38%),
-        radial-gradient(circle at 88% 82%, rgba(179, 107, 35, 0.2), transparent 34%),
-        linear-gradient(140deg, var(--bg-start) 0%, #8972a8 44%, var(--bg-end) 100%);
-      color: var(--text-main);
-    }
-
-    .page {
-      width: min(1080px, 100%);
-      background: var(--card-bg);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      backdrop-filter: blur(8px);
-      box-shadow: 0 20px 45px rgba(8, 15, 28, 0.48);
-      overflow: hidden;
-      animation: rise-in 420ms ease-out;
-    }
-
-    header {
-      padding: 18px 22px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-size: clamp(1.4rem, 2.8vw, 1.95rem);
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .nav a {
-      color: var(--text-main);
-      text-decoration: none;
-      font-size: 0.92rem;
-      padding: 8px 12px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      background: transparent;
-      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
-    }
-
-    .nav a:hover {
-      background: var(--nav-bg);
-      border-color: var(--line);
-    }
-
-    .nav a.active {
-      background: rgba(179, 107, 35, 0.22);
-      border-color: rgba(255, 226, 198, 0.7);
-      color: #fff8ef;
-      font-weight: 600;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--focus-ring);
-      outline-offset: 2px;
-    }
-
-    .content {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 24px;
-      padding: 24px 22px;
-    }
-
-    .hero-image {
-      width: min(100%, 520px);
-      display: block;
-      height: auto;
-      border-radius: 16px;
-    }
-
-    h2 {
-      font-size: clamp(1.4rem, 2.5vw, 1.9rem);
-      margin: 0;
-    }
-
-    p {
-      font-size: 1.04rem;
-      max-width: 600px;
-      margin: 12px auto 26px;
-      line-height: 1.7;
-      color: var(--text-soft);
-    }
-
-    .play-badge img {
-      width: 180px;
-      height: auto;
-      margin-top: 2px;
-      transition: transform 180ms ease, filter 180ms ease;
-      border-radius: 10px;
-      box-shadow: 0 8px 18px rgba(127, 0, 0, 0.2);
-    }
-
-    .play-badge img:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.05);
-    }
-
-    footer {
-      font-size: 0.92rem;
-      color: var(--text-soft);
-      margin-top: 6px;
-      padding: 18px 22px 22px;
-      border-top: 1px solid var(--line);
-    }
-
-    .links a {
-      color: var(--text-main);
-      text-decoration: underline;
-      margin: 0 10px;
-      font-size: 0.95rem;
-    }
-
-    .links a:hover {
-      color: #ffd8b5;
-      text-decoration-thickness: 2px;
-    }
-
-    .text {
-      max-width: 520px;
-      text-align: center;
-    }
-
-    @keyframes rise-in {
-      from {
-        opacity: 0;
-        transform: translateY(8px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (min-width: 768px) {
-      .content {
-        flex-direction: row;
-        justify-content: space-between;
-        text-align: left;
-        padding: 34px 34px 30px;
-        gap: 34px;
-      }
-
-      header {
-        padding: 18px 34px;
-      }
-
-      .text {
-        max-width: 430px;
-        text-align: left;
-      }
-
-      .hero-image {
-        max-width: 420px;
-      }
-
-      p {
-        margin-left: 0;
-      }
-
-      footer {
-        text-align: left;
-        padding: 18px 34px 22px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -242,6 +34,60 @@
           </a>
         </div>
       </div>
+    </div>
+
+    <div class="doc about">
+      <h2>About the app</h2>
+      <p>Sićevo Gorge is a free pocket guide for the village of Sićevo and the Sićevo gorge,
+      near Niš in Serbia. It is made for visitors and for everyone who wants to learn
+      something new about this place. There is no tourist guide for the area, so the app
+      puts all the information in one place.</p>
+
+      <h2>What you can do</h2>
+      <ul>
+        <li><strong>Browse places by category.</strong> There are ten categories: culture and
+        history, monasteries and churches, nature and landscapes, hiking locations, sports and
+        recreation, fountains and places to relax, accommodation, hotels and restaurants,
+        bus stations, and health and gas stations.</li>
+        <li><strong>Read about each place.</strong> Every place has a description, a photo
+        gallery, a timeline of historical events, YouTube videos, and its location on the map
+        with directions in Google Maps.</li>
+        <li><strong>Find places near you.</strong> When you are in Sićevo, the map shows the
+        places around you, within 1 to 5 km.</li>
+        <li><strong>Get to know the village.</strong> Photos and stories about Sićevo and the
+        gorge, the village gallery and its history.</li>
+        <li><strong>Plan your trip.</strong> The bus timetable between Niš and Sićevo is in the
+        app. City and suburban public transport in the City of Niš is free.</li>
+        <li><strong>Read more.</strong> Books and websites about Sićevo are listed in the
+        Literature section.</li>
+      </ul>
+
+      <h2>Good to know</h2>
+      <ul>
+        <li>The app is in Serbian and English.</li>
+        <li>It follows your phone's light or dark theme.</li>
+        <li>Places, photos and videos need an internet connection; this keeps the app small.
+        The rest of the app works offline.</li>
+        <li>No account is needed.</li>
+        <li>The content is for information only. It comes from books and websites, which are
+        listed in the Literature section. Every photo from the internet shows its source.</li>
+      </ul>
+
+      <h2>User guide</h2>
+      <p>How to use the app, screen by screen:
+      <a href="user-guide-en.html">English</a> ·
+      <a href="user-guide-sr.html" lang="sr">Srpski</a></p>
+
+      <h2>Help the app grow</h2>
+      <p>The Sićevo gorge is big, and so far the app shows only part of it. Write to
+      <a href="mailto:drvucic94@gmail.com">drvucic94@gmail.com</a> if you:</p>
+      <ul>
+        <li>know a place that should be in the app;</li>
+        <li>want to add information;</li>
+        <li>have photos that show a place better (your name will be shown as the author);</li>
+        <li>notice a mistake in the app or in a translation;</li>
+        <li>have an idea for making the app better.</li>
+      </ul>
     </div>
 
     <footer>
