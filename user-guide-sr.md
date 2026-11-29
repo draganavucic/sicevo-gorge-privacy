@@ -4,9 +4,9 @@ title: Uputstvo
 lang: sr
 ---
 
-# Uputstvo za aplikaciju Sićevačka klisura
+# Uputstvo
 
-[English version](user-guide-en.html)
+[User Guide in English](user-guide-en.html)
 
 Aplikacija Sićevačka klisura vodi vas kroz selo Sićevo i Sićevačku klisuru. U njoj su mesta koja vredi posetiti, fotografije, video snimci, istorija sela i red vožnje autobusa.
 

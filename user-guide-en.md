@@ -1,14 +1,14 @@
 ---
 layout: default
-title: User guide
+title: User Guide
 lang: en
 ---
 
-# Sićevo gorge app: user guide
+# User Guide
 
-[Srpska verzija](user-guide-sr.html)
+[Uputstvo na srpskom](user-guide-sr.html)
 
-The Sićevo gorge app takes you through the village of Sićevo and the Sićevo gorge. It has places worth visiting, photos, videos, the village history and the bus timetable.
+The Sićevo Gorge app takes you through the village of Sićevo and the Sićevo gorge. It has places worth visiting, photos, videos, the village history and the bus timetable.
 
 ## Before you start
 
