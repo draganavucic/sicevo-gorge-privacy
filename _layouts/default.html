@@ -18,6 +18,9 @@
           <a href="index.html">Home</a>
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms & Conditions</a>
+          <!-- Only the guide pages use this layout, so the guide is always the
+               current page; on the Serbian guide it stays on the Serbian one. -->
+          <a class="active" aria-current="page" href="{% if page.lang == 'sr' %}user-guide-sr.html{% else %}user-guide-en.html{% endif %}">User Guide</a>
         </nav>
       </div>
     </header>
